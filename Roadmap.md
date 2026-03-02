@@ -51,7 +51,7 @@ Goal: Teach basic resource loop.
 
 Costs Faith only
 
-Converts 1–X followers (1d4)
+Converts 1 follower
 
 Unlocks Hunger system
 
